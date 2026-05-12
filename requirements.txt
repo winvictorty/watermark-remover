@@ -1,0 +1,11 @@
+opencv-python-headless==4.9.0.80
+numpy==1.26.4
+Pillow==9.5.0
+scipy==1.13.0
+easyocr==1.7.1
+simple-lama-inpainting==0.1.2
+torch==2.3.0
+torchvision==0.18.0
+click==8.1.7
+ffmpeg-python==0.2.0
+tqdm==4.66.4
